@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MY PORTFOLIO</title>
+    <!-- @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Signika:wght@300..700&display=swap'); -->
+</head>
+<style>
+    @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Signika:wght@300..700&display=swap');
+
+    body {
+        background: linear-gradient(to bottom, #0056b8, #00EAFF, #002A85);
+        color: white;
+
+    }
+
+    #home {
+        height: 100vh;
+        width: 100vw;
+        padding: 20px;
+        margin-bottom: 50px;
+
+    }
+
+    #home h1 {
+        font-size: 100px;
+    }
+
+    #navi {
+        height: 20vh;
+        width: 100vh;
+    }
+
+    #navi ul {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 20vh;
+        width: 100%;
+        height: 20vh;
+        border: none solid black;
+        border-radius: 20px;
+        box-shadow: rgb(3, 8, 104) 0px 1px 20px 2px;
+        background: rgba(255, 255, 255, 0.1);
+        backdrop-filter: blur(10px);
+        color: #fff;
+        position: fixed;
+        top: 0;
+        list-style: none;
+        left: -2.5vh;
+
+
+    }
+
+    #navi ul li {
+        transition: transform 0.2s ease-in-out,
+            background-color 0.3s ease,
+            color 0.3s ease;
+    }
+
+    #navi ul li a {
+        text-decoration: none;
+        color: white;
+    }
+
+    #navi ul li a:hover {
+        transform: scale(1.3);
+        border-right: 2px solid;
+        border-image: linear-gradient(to right, white, rgba(255, 255, 255, 0.1)) 1;
+    }
+
+    #education {
+        min-height: 100vh;
+        width: 100vw;
+        padding: 55px;
+    }
+
+    #skills {
+        min-height: 100vh;
+        padding: 50px;
+
+        box-sizing: border-box;
+        overflow-y: auto;
+    }
+
+    #skills li {
+        list-style: none;
+    }
+
+    #skills h1 {
+        font-size: 100px;
+    }
+
+    #skills h2 {
+        font-size: 50px;
+    }
+
+    #skills h3 {
+        font-size: 25px;
+    }
+
+    #education li {
+        list-style: none;
+    }
+
+    #education h1 {
+        font-size: 100px;
+    }
+
+    #education h2 {
+        font-size: 50px;
+    }
+
+    #education h3 {
+        font-size: 25px;
+    }
+
+    #projects {
+        min-height: 100vh;
+        width: 100vw;
+        padding: 55px;
+
+    }
+
+    #projects h1 {
+        font-size: 100px;
+    }
+
+    #projects h2 {
+        font-size: 50px;
+    }
+
+    #aboutme {
+        min-height: 100vh;
+        width: 100vw;
+        padding: 55px;
+
+    }
+
+    #aboutme h1 {
+        font-size: 100px;
+    }
+
+    #aboutme p {
+        font-size: 40px;
+    }
+
+    .sklcont1 {
+        background-color: #002A85;
+        height: auto;
+        width: auto;
+        padding: 10vh;
+        border-radius: 50px;
+        margin-bottom: 10vh;
+    }
+
+    .sklcont1:hover {
+        background-color: #aac6ee;
+        color: rgb(5, 120, 208);
+        transition: 0.2s ease-in-out;
+
+
+    }
+
+    .sklcont2 {
+        background-color: #002A85;
+        height: auto;
+        width: auto;
+        padding: 10vh;
+        border-radius: 50px;
+        margin-bottom: 10vh;
+    }
+
+    .sklcont2:hover {
+        background-color: #aac6ee;
+        color: rgb(5, 120, 208);
+        transition: 0.2s ease-in-out;
+
+
+    }
+
+    .sklcont3 {
+        background-color: #002A85;
+        height: auto;
+        width: auto;
+        padding: 10vh;
+        border-radius: 50px;
+    }
+
+    .sklcont3:hover {
+        background-color: #aac6ee;
+        color: rgb(5, 120, 208);
+        transition: 0.2s ease-in-out;
+
+
+    }
+
+    .html img {
+        height: 20vh;
+        width: 10vw;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        opacity: 0;
+    }
+
+    .html img :hover {
+        opacity: 100%;
+        transition: 0.2s ease-in-out;
+    }
+
+    #admin {
+        height: 150px;
+        border-radius: 20px;
+        border: 2px solid rgb(197, 197, 252);
+
+    }
+
+    #experience {
+        min-height: 100vh;
+        padding: 50px;
+
+        box-sizing: border-box;
+        overflow-y: auto;
+    }
+
+    #experience li {
+        list-style: none;
+    }
+
+    #experience h1 {
+        font-size: 100px;
+    }
+
+    #experience h2 {
+        font-size: 50px;
+    }
+
+    #experience h3 {
+        font-size: 25px;
+    }
+
+    #skillhead {
+        transition: transform 3s ease;
+        transform: scale(1);
+        /* Smoothness fix */
+        
+    }
+</style>
+
+<body>
+
+    <section id="home">
+        <nav id="navi">
+            <ul>
+                <li><a href="#home">HOME</a></li>
+
+                <li><a id="skill" href="#skills">SKILLS</a></li>
+                <li><a href="#projects">PROJECTS</a></li>
+                <li><a href="#education">EDUCATION</a></li>
+                <li><a href="#experience">EXPERIENCE</a></li>
+                <li><a href="#aboutme">ABOUT</a></li>
+            </ul>
+        </nav>
+        <h1>Code. Create. Innovate.</h1>
+        <img id="admin" src="admin.jpeg" alt="">
+        <h2>Aspiring Web Developer & Frontend Enthusiast</h2>
+        <p>Hi, I’m Akash 👋
+            From a young age, I’ve been passionate about coding and technology. Currently, I’m learning frontend
+            development while also exploring C and Python. Along with tech, I have creative interests in dancing,
+            singing, and freelancing as a realistic drawing artist. My vision is to grow as a tech + creative individual
+            and build innovative solutions.
+        </p>
+    </section>
+    <section id="skills">
+        <h1 id="skillhead">Skills</h1>
+
+        <div class="sklcont1">
+            <h2>Technical Skills</h2>
+            <ul>
+                <li>
+                    <h3>WEB</h3>
+                    <ul>
+                        <li>HTML</li>
+                </li>
+                <li>CSS</li>
+                <li>JS</li>
+                <li>DOM</li>
+            </ul>
+            </li>
+            <li>
+                <h3>PROGRAMMING:</h3>
+                <ul>
+                    <li>Python</li>
+                    <li>C</li>
+                </ul>
+            </li>
+            <li>
+                <h3>CORE CS CONCEPT </h3>
+                <ul>
+                    <li>Data Structures</li>
+                </ul>
+            </li>
+            </ul>
+        </div>
+
+        <div class="sklcont2">
+            <h2>Soft Skills</h2>
+            <ul>
+                <li>Communication</li>
+                <li>Problem-Solving</li>
+                <li>Creativity</li>
+                <li>Teamwork</li>
+                <li>Time Management</li>
+            </ul>
+        </div>
+
+        <div class="sklcont3">
+            <h2>Other Interests</h2>
+            <ul>
+                <li>Drawing</li>
+                <li>Singing</li>
+                <li>Dancing</li>
+                <li>Freelancing</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h1>My Projects</h1>
+
+        <div class="project">
+            <h2>Responsive Landing Page</h2>
+            <p>A responsive landing page designed with modern UI principles and clean layout.</p>
+            <p><strong>Technologies:</strong> HTML, CSS</p>
+            <iframe src="https://codepen.io/Akash-Mahapatra/full/vENqpVb" height="450"
+                style="width:100%; border:2px solid #ccc; border-radius:8px;" allowfullscreen>
+            </iframe>
+            <h2>STOP WATCH WEB APPLICATION</h2>
+            <p>A digital stopwatch with start, stop, and reset features, built with JavaScript.</p>
+            <p><strong>Technologies:</strong> HTML, CSS, JavaScript</p>
+
+            <iframe src="https://codepen.io/Akash-Mahapatra/full/azvgExG" height="450"
+                style="width:100%; border:2px solid #ccc; border-radius:8px;" allowfullscreen>
+            </iframe>
+            <h2>Tic-Tac-Toe Web application</h2>
+            <p>A two-player interactive game with win/draw detection and a simple UI.</p>
+            <p><strong>Technologies:</strong> HTML, CSS, JavaScript</p>
+            <iframe src="https://codepen.io/Akash-Mahapatra/full/KwdjZja" height="450"
+                style="width:100%; border:2px solid #ccc; border-radius:8px;" allowfullscreen>
+            </iframe>
+        </div>
+    </section>
+    <section id="education">
+        <h1>Education</h1>
+
+        <div class="edu-card">
+            <h2>Class 12th – CBSE</h2>
+            <h3>Percentage: 83%</h3>
+        </div>
+
+        <div class="edu-card">
+            <h2>Class 10th – CBSE</h2>
+            <h3>Percentage: 89%</h3>
+        </div>
+    </section>
+    <section id="experience">
+        <h1>Experience</h1>
+        <h2>This internship marks my first professional experience in the field of Web Development.
+            I am currently exploring frontend technologies and building real-world projects to strengthen my skills.</h2>
+    </section>
+
+
+
+    <section id="aboutme">
+
+        <h1>ABOUT ME </h1>
+        <p>I believe in continuous learning and effective communication.
+            My strengths include problem-solving, creativity, and the ability to work both independently and as part of
+            a team.
+        </p>
+    </section>
+
+</body>
+
+</html>
